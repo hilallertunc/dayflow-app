@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "390497573310",
+    "project_id": "dayflownew",
+    "storage_bucket": "dayflownew.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:390497573310:android:de1d52d5f187642a6101ef",
+        "android_client_info": {
+          "package_name": "com.example.dayflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2rhFNKd36YUanxGj6HX9Ea4qKHEL6dWw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
